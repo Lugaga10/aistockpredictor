@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+yfinance
+matplotlib
+scikit-learn
+tensorflow
+# requirements.txt
+
+
+
+
+
+
+
